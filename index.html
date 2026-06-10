@@ -1,0 +1,1033 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Larissa Machado — Psicoterapia e Hipnoterapia</title>
+  <meta name="description" content="Atendimento em Psicoterapia e Hipnoterapia com Larissa Machado para mulheres que desejam quebrar padrões emocionais e se tornar verdadeiramente donas de si. Presencial em Irecê-BA e online para todo o Brasil." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ── TOKENS ── */
+    :root {
+      /* Base */
+      --white:       #FFFFFF;
+      --off-white:   #FDFBFF;
+      --lilac-xlt:   #F4F0FF;   /* seções alternadas */
+      --lilac-lt:    #EDE6FF;   /* cards, tags */
+      --lilac-mid:   #C9B8F4;   /* bordas, dividers */
+      --lilac-acc:   #9B7FE8;   /* ícones, labels */
+      --purple:      #7C3AED;   /* botões principais */
+      --purple-hv:   #6D28D9;   /* hover botão */
+      --purple-deep: #4C1D95;   /* seções "escuras" */
+      --purple-hero: #2E1065;   /* hero fundo */
+      --text:        #1E0A3C;   /* texto principal */
+      --text-muted:  #6B5C7E;   /* texto secundário */
+      --text-on-dark:#F0EAFF;   /* texto em fundo escuro */
+      --radius: 6px;
+      --transition: 0.25s ease;
+    }
+
+    /* ── RESET ── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      color: var(--text);
+      background: var(--white);
+    }
+    img { max-width: 100%; display: block; }
+    a { text-decoration: none; color: inherit; }
+    h1, h2, h3 {
+      font-family: 'Cormorant Garamond', serif;
+      line-height: 1.2;
+      font-weight: 400;
+    }
+
+    /* ── UTIL ── */
+    .container      { max-width: 900px;  margin: 0 auto; padding: 0 24px; }
+    .container--wide{ max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+    .section        { padding: 88px 0; }
+
+    .label {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--lilac-acc);
+      margin-bottom: 14px;
+    }
+    .label--on-dark { color: var(--lilac-mid); }
+
+    .divider {
+      width: 44px; height: 2px;
+      background: var(--lilac-acc);
+      margin: 20px 0 32px;
+    }
+    .divider--center { margin: 20px auto 32px; }
+    .divider--purple { background: var(--purple); }
+
+    /* ── BUTTONS ── */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--purple);
+      color: #fff;
+      font-family: 'Inter', sans-serif;
+      font-size: 15px;
+      font-weight: 500;
+      letter-spacing: 0.03em;
+      padding: 15px 34px;
+      border-radius: var(--radius);
+      border: none;
+      cursor: pointer;
+      transition: background var(--transition), transform var(--transition), box-shadow var(--transition);
+    }
+    .btn:hover {
+      background: var(--purple-hv);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(124,58,237,0.35);
+    }
+    .btn--outline {
+      background: transparent;
+      border: 1.5px solid var(--purple);
+      color: var(--purple);
+    }
+    .btn--outline:hover {
+      background: var(--purple);
+      color: #fff;
+    }
+    .btn--white {
+      background: #fff;
+      color: var(--purple);
+    }
+    .btn--white:hover {
+      background: var(--lilac-xlt);
+      box-shadow: 0 8px 24px rgba(255,255,255,0.2);
+    }
+    .cta-group { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 32px; }
+
+    /* ── NAV ── */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 32px;
+      background: rgba(255,255,255,0.90);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(156,124,232,0.15);
+    }
+    .nav__logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 19px;
+      font-weight: 400;
+      color: var(--text);
+      letter-spacing: 0.03em;
+    }
+    .nav__logo span { color: var(--purple); }
+    .nav__cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--purple);
+      border: 1.5px solid rgba(124,58,237,0.4);
+      border-radius: var(--radius);
+      padding: 9px 20px;
+      transition: background var(--transition), border-color var(--transition);
+    }
+    .nav__cta:hover { background: var(--purple); color: #fff; border-color: var(--purple); }
+
+    /* ══════════════ HERO ══════════════ */
+    #hero {
+      min-height: 100vh;
+      background: linear-gradient(145deg, var(--purple-hero) 0%, #3B1F8C 55%, var(--purple-deep) 100%);
+      display: flex;
+      align-items: center;
+      padding: 100px 24px 70px;
+      position: relative;
+      overflow: hidden;
+    }
+    #hero::before {
+      content: '';
+      position: absolute;
+      top: -160px; right: -160px;
+      width: 520px; height: 520px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(200,180,255,0.12) 0%, transparent 68%);
+    }
+    #hero::after {
+      content: '';
+      position: absolute;
+      bottom: -120px; left: -80px;
+      width: 440px; height: 440px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(155,127,232,0.14) 0%, transparent 68%);
+    }
+    .hero__inner {
+      max-width: 780px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+    .hero__eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 12px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--lilac-mid);
+      margin-bottom: 28px;
+      font-weight: 500;
+    }
+    .hero__eyebrow::before {
+      content: '';
+      display: inline-block;
+      width: 28px; height: 1px;
+      background: var(--lilac-acc);
+    }
+    #hero h1 {
+      font-size: clamp(42px, 7vw, 76px);
+      font-weight: 300;
+      color: #fff;
+      margin-bottom: 24px;
+      letter-spacing: -0.01em;
+    }
+    #hero h1 em { font-style: italic; color: var(--lilac-mid); }
+    .hero__sub {
+      font-size: 18px;
+      color: rgba(240,234,255,0.78);
+      max-width: 600px;
+      line-height: 1.75;
+      margin-bottom: 20px;
+    }
+    .hero__badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin: 24px 0 40px;
+    }
+    .hero__badges span {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 14px;
+      color: var(--lilac-mid);
+      font-weight: 400;
+    }
+    .hero__badges span::before { content: '◆'; font-size: 8px; color: var(--lilac-acc); }
+    .hero__note {
+      margin-top: 22px;
+      font-size: 13px;
+      color: rgba(240,234,255,0.48);
+      font-style: italic;
+    }
+
+    /* ══════════════ IDENTIFICAÇÃO ══════════════ */
+    #identificacao { background: var(--white); }
+    #identificacao .container { max-width: 800px; }
+    #identificacao h2 { font-size: clamp(30px, 5vw, 52px); color: var(--text); margin-bottom: 8px; }
+    #identificacao h2 em { font-style: italic; color: var(--purple); }
+    .ident__text { font-size: 17px; color: var(--text-muted); line-height: 1.9; margin-bottom: 20px; }
+    .ident__text strong { color: var(--text); font-weight: 500; }
+    .ident__close {
+      margin-top: 40px;
+      padding: 28px 32px;
+      border-left: 3px solid var(--lilac-acc);
+      background: var(--lilac-xlt);
+      border-radius: 0 var(--radius) var(--radius) 0;
+      font-size: 17px;
+      color: var(--text);
+      line-height: 1.75;
+    }
+    .ident__close strong { color: var(--purple); font-weight: 600; }
+
+    /* ══════════════ DORES ══════════════ */
+    #dores { background: var(--lilac-xlt); }
+    #dores h2 { font-size: clamp(28px, 4.5vw, 48px); color: var(--text); margin-bottom: 48px; }
+    #dores h2 em { font-style: italic; color: var(--purple); }
+
+    .dores__grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+      margin-bottom: 48px;
+    }
+    .dore-card {
+      background: var(--white);
+      border: 1.5px solid var(--lilac-lt);
+      border-radius: 8px;
+      padding: 24px 22px;
+      transition: border-color var(--transition), box-shadow var(--transition);
+    }
+    .dore-card:hover {
+      border-color: var(--lilac-acc);
+      box-shadow: 0 4px 20px rgba(155,127,232,0.15);
+    }
+    .dore-card__icon { font-size: 24px; margin-bottom: 12px; }
+    .dore-card p { font-size: 15px; color: var(--text-muted); line-height: 1.6; }
+
+    .dores__close {
+      max-width: 660px;
+      margin: 0 auto;
+      text-align: center;
+      padding: 32px;
+      background: var(--white);
+      border-radius: 8px;
+      border: 1.5px solid var(--lilac-lt);
+    }
+    .dores__close p { font-size: 17px; color: var(--text-muted); line-height: 1.85; }
+    .dores__close strong { color: var(--text); font-weight: 600; }
+
+    /* ══════════════ O QUE FAZ ══════════════ */
+    #sobre-atendimento { background: var(--white); }
+    #sobre-atendimento .container { max-width: 780px; }
+    #sobre-atendimento h2 { font-size: clamp(28px, 4.5vw, 52px); color: var(--text); margin-bottom: 28px; }
+    #sobre-atendimento h2 em { font-style: italic; color: var(--purple); }
+    #sobre-atendimento p { font-size: 17px; color: var(--text-muted); line-height: 1.9; margin-bottom: 18px; }
+    #sobre-atendimento p strong { color: var(--text); font-weight: 500; }
+    .sobre__quote {
+      margin-top: 44px;
+      padding: 32px 36px;
+      background: linear-gradient(135deg, var(--purple-deep), var(--purple));
+      border-radius: 8px;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(20px, 3vw, 28px);
+      font-style: italic;
+      color: var(--lilac-mid);
+      line-height: 1.5;
+      text-align: center;
+    }
+
+    /* ══════════════ MODALIDADES ══════════════ */
+    #modalidades { background: var(--lilac-xlt); }
+    #modalidades h2 {
+      font-size: clamp(28px, 4vw, 48px);
+      color: var(--text);
+      margin-bottom: 48px;
+      text-align: center;
+    }
+    .modal__grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 28px;
+    }
+    .modal__card {
+      background: var(--white);
+      border: 1.5px solid var(--lilac-lt);
+      border-radius: 10px;
+      padding: 40px 32px;
+      position: relative;
+      overflow: hidden;
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+    .modal__card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 36px rgba(124,58,237,0.12);
+    }
+    .modal__card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--lilac-acc), var(--purple));
+    }
+    .modal__badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--lilac-acc);
+      margin-bottom: 14px;
+    }
+    .modal__card h3 { font-size: 26px; color: var(--text); margin-bottom: 16px; }
+    .modal__card p { font-size: 15px; color: var(--text-muted); line-height: 1.8; margin-bottom: 10px; }
+    .modal__card ul { list-style: none; margin: 18px 0 28px; }
+    .modal__card ul li {
+      font-size: 14px;
+      color: var(--text-muted);
+      padding: 7px 0 7px 20px;
+      position: relative;
+      border-bottom: 1px solid var(--lilac-xlt);
+    }
+    .modal__card ul li::before { content: '—'; position: absolute; left: 0; color: var(--lilac-acc); }
+
+    /* ══════════════ PSICOTERAPIA ══════════════ */
+    #psicoterapia { background: var(--white); }
+    #psicoterapia .inner { max-width: 800px; margin: 0 auto; }
+    #psicoterapia h2 { font-size: clamp(28px, 4.5vw, 52px); color: var(--text); margin-bottom: 24px; }
+    #psicoterapia h2 em { font-style: italic; color: var(--purple); }
+    #psicoterapia p { font-size: 17px; color: var(--text-muted); line-height: 1.9; margin-bottom: 18px; }
+    #psicoterapia p strong { color: var(--text); font-weight: 500; }
+    .psico__temas { margin: 32px 0; }
+    .psico__temas h4 {
+      font-family: 'Inter', sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 18px;
+    }
+    .psico__tags { display: flex; flex-wrap: wrap; gap: 10px; }
+    .psico__tags span {
+      display: inline-block;
+      background: var(--lilac-xlt);
+      border: 1px solid var(--lilac-lt);
+      border-radius: 100px;
+      padding: 7px 18px;
+      font-size: 13.5px;
+      color: var(--purple);
+      font-weight: 400;
+      transition: background var(--transition), border-color var(--transition);
+    }
+    .psico__tags span:hover { background: var(--lilac-lt); border-color: var(--lilac-acc); }
+
+    .psico__close {
+      margin-top: 40px;
+      padding: 28px 32px;
+      border-left: 3px solid var(--purple);
+      background: var(--lilac-xlt);
+      border-radius: 0 var(--radius) var(--radius) 0;
+    }
+    .psico__close p { font-size: 17px; color: var(--text); margin: 0; }
+    .psico__close em { font-style: italic; color: var(--purple); }
+
+    /* ══════════════ HIPNOTERAPIA ══════════════ */
+    #hipnoterapia { background: var(--purple-deep); }
+    #hipnoterapia .inner { max-width: 800px; margin: 0 auto; }
+    #hipnoterapia h2 { font-size: clamp(28px, 4.5vw, 52px); color: var(--text-on-dark); margin-bottom: 24px; }
+    #hipnoterapia h2 em { font-style: italic; color: var(--lilac-mid); }
+    #hipnoterapia p { font-size: 17px; color: rgba(240,234,255,0.78); line-height: 1.9; margin-bottom: 18px; }
+    #hipnoterapia p strong { color: var(--text-on-dark); font-weight: 500; }
+    .hipno__list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 10px;
+      margin: 28px 0;
+      list-style: none;
+    }
+    .hipno__list li {
+      display: flex; align-items: center; gap: 10px;
+      font-size: 15px; color: rgba(240,234,255,0.82);
+    }
+    .hipno__list li::before { content: '◆'; font-size: 7px; color: var(--lilac-acc); flex-shrink: 0; }
+
+    .hipno__obs {
+      margin-top: 36px;
+      padding: 28px 32px;
+      background: rgba(255,255,255,0.07);
+      border: 1px solid rgba(201,184,244,0.25);
+      border-radius: 8px;
+    }
+    .hipno__obs h4 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 20px;
+      color: var(--lilac-mid);
+      margin-bottom: 16px;
+    }
+    .hipno__obs ul { list-style: none; }
+    .hipno__obs ul li {
+      font-size: 15px; color: rgba(240,234,255,0.76);
+      padding: 7px 0 7px 20px; position: relative;
+      border-bottom: 1px solid rgba(255,255,255,0.07);
+    }
+    .hipno__obs ul li::before { content: '—'; position: absolute; left: 0; color: var(--lilac-acc); }
+
+    /* ══════════════ DIFERENCIAL ══════════════ */
+    #diferencial { background: var(--lilac-xlt); text-align: center; }
+    #diferencial .container { max-width: 760px; }
+    #diferencial h2 { font-size: clamp(28px, 4.5vw, 52px); color: var(--text); margin-bottom: 28px; }
+    #diferencial h2 em { font-style: italic; color: var(--purple); }
+    #diferencial p { font-size: 17px; color: var(--text-muted); line-height: 1.9; margin-bottom: 18px; }
+    #diferencial p strong { color: var(--text); font-weight: 600; }
+    .diferencial__frase {
+      margin-top: 48px;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(26px, 4vw, 48px);
+      font-style: italic;
+      color: var(--purple);
+      line-height: 1.4;
+    }
+
+    /* ══════════════ PARA QUEM ══════════════ */
+    #para-quem { background: var(--white); }
+    #para-quem > .container--wide > h2 {
+      font-size: clamp(26px,4vw,46px);
+      color: var(--text);
+      text-align: center;
+      margin-bottom: 48px;
+    }
+    .paraquem__grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+    }
+    @media(max-width:640px){ .paraquem__grid { grid-template-columns:1fr; } }
+    .paraquem__card { padding: 36px 30px; border-radius: 10px; }
+    .paraquem__card--sim { background: var(--lilac-xlt); border: 1.5px solid var(--lilac-lt); }
+    .paraquem__card--nao { background: var(--white); border: 1.5px solid #F0E8E8; }
+    .paraquem__card h3 { font-size: 22px; margin-bottom: 24px; }
+    .paraquem__card--sim h3 { color: var(--purple); }
+    .paraquem__card--nao h3 { color: var(--text-muted); }
+    .paraquem__card ul { list-style: none; }
+    .paraquem__card ul li {
+      font-size: 15px;
+      padding: 9px 0 9px 26px;
+      position: relative;
+      border-bottom: 1px solid rgba(26,10,36,0.07);
+      line-height: 1.5;
+    }
+    .paraquem__card--sim ul li { color: var(--text); }
+    .paraquem__card--nao ul li { color: var(--text-muted); }
+    .paraquem__card--sim ul li::before { content: '✓'; position: absolute; left: 0; color: var(--purple); font-weight: 700; }
+    .paraquem__card--nao ul li::before { content: '×'; position: absolute; left: 0; color: #C07070; font-weight: 600; }
+
+    .paraquem__nota {
+      margin-top: 28px;
+      padding: 18px 24px;
+      background: #FFF8F0;
+      border-radius: var(--radius);
+      border-left: 3px solid #E0A060;
+      font-size: 14px;
+      color: #7A5030;
+    }
+
+    /* ══════════════ SOBRE LARISSA ══════════════ */
+    #sobre-larissa { background: var(--lilac-xlt); }
+    .sobre__grid {
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 56px;
+      align-items: center;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    @media(max-width:640px){ .sobre__grid { grid-template-columns:1fr; gap:32px; } }
+    .sobre__foto {
+      aspect-ratio: 4/5;
+      background: linear-gradient(135deg, var(--lilac-lt), var(--lilac-mid));
+      border-radius: 8px;
+      overflow: hidden;
+      position: relative;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .sobre__foto img { width:100%; height:100%; object-fit:cover; }
+    .sobre__foto-placeholder {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 14px;
+      color: rgba(78,41,162,0.5);
+      text-align: center;
+      padding: 20px;
+      line-height: 1.7;
+    }
+    .sobre__content h2 { font-size: clamp(26px,4vw,44px); color: var(--text); margin-bottom: 20px; }
+    .sobre__content p { font-size: 16px; color: var(--text-muted); line-height: 1.9; margin-bottom: 14px; }
+    .sobre__assinatura {
+      margin-top: 32px;
+      padding-left: 20px;
+      border-left: 2px solid var(--lilac-acc);
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(20px,3vw,28px);
+      font-style: italic;
+      color: var(--purple);
+      line-height: 1.5;
+    }
+
+    /* ══════════════ AGENDAMENTO ══════════════ */
+    #agendamento { background: var(--white); }
+    #agendamento .container { max-width: 720px; }
+    #agendamento h2 { font-size: clamp(28px,4.5vw,52px); color: var(--text); margin-bottom: 20px; }
+    #agendamento h2 em { font-style: italic; color: var(--purple); }
+    #agendamento > .container > .lead {
+      font-size: 17px; color: var(--text-muted); line-height: 1.8; margin-bottom: 44px;
+    }
+    .steps { display: flex; flex-direction: column; margin-bottom: 44px; }
+    .step {
+      display: flex; gap: 22px;
+      padding: 22px 0;
+      border-bottom: 1px solid var(--lilac-xlt);
+    }
+    .step:last-child { border-bottom: none; }
+    .step__num {
+      flex-shrink: 0;
+      width: 40px; height: 40px;
+      border: 1.5px solid var(--lilac-acc);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 18px;
+      color: var(--purple);
+    }
+    .step__content h4 { font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 3px; }
+    .step__content p  { font-size: 14px; color: var(--text-muted); }
+
+    /* ══════════════ FAQ ══════════════ */
+    #faq { background: var(--lilac-xlt); }
+    #faq h2 { font-size: clamp(28px,4vw,46px); color: var(--text); text-align:center; margin-bottom:44px; }
+    .faq__list { max-width: 800px; margin: 0 auto; }
+    .faq__item { background: var(--white); border-radius: 8px; margin-bottom: 10px; overflow: hidden; }
+    .faq__item summary {
+      list-style: none;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 24px;
+      font-size: 15.5px;
+      font-weight: 500;
+      color: var(--text);
+      gap: 16px;
+    }
+    .faq__item summary::-webkit-details-marker { display: none; }
+    .faq__item summary::after {
+      content: '+';
+      flex-shrink: 0;
+      width: 28px; height: 28px;
+      display: flex; align-items: center; justify-content: center;
+      background: var(--lilac-xlt);
+      border-radius: 50%;
+      font-size: 18px;
+      color: var(--purple);
+      transition: background var(--transition);
+    }
+    .faq__item[open] summary::after { content: '−'; background: var(--lilac-lt); }
+    .faq__answer { padding: 0 24px 22px; font-size: 15px; color: var(--text-muted); line-height: 1.8; }
+
+    /* ══════════════ CTA FINAL ══════════════ */
+    #cta-final {
+      background: linear-gradient(135deg, var(--purple-hero) 0%, #3B1F8C 50%, var(--purple-deep) 100%);
+      text-align: center;
+      padding: 96px 24px;
+      position: relative;
+      overflow: hidden;
+    }
+    #cta-final::before {
+      content: '';
+      position: absolute;
+      top: 50%; left: 50%;
+      transform: translate(-50%,-50%);
+      width: 700px; height: 700px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(200,180,255,0.1) 0%, transparent 65%);
+    }
+    #cta-final .container { max-width: 720px; position: relative; z-index:1; }
+    #cta-final h2 { font-size: clamp(30px,5vw,60px); color: #fff; margin-bottom: 24px; }
+    #cta-final h2 em { font-style: italic; color: var(--lilac-mid); }
+    #cta-final p { font-size: 17px; color: rgba(240,234,255,0.76); line-height: 1.8; margin-bottom: 14px; }
+    #cta-final p strong { color: var(--lilac-mid); font-weight: 500; }
+    #cta-final .cta-group { justify-content: center; margin-top: 44px; }
+    .cta__note { margin-top: 24px; font-size: 13px; color: rgba(240,234,255,0.4); }
+
+    /* ══════════════ FOOTER ══════════════ */
+    footer {
+      background: var(--purple-hero);
+      padding: 32px 24px;
+      text-align: center;
+      border-top: 1px solid rgba(155,127,232,0.15);
+    }
+    footer p { font-size: 13px; color: rgba(240,234,255,0.38); }
+    footer p strong { color: rgba(240,234,255,0.6); font-weight: 400; }
+
+    /* ══════════════ FLOATING WA ══════════════ */
+    .wa-float {
+      position: fixed;
+      bottom: 28px; right: 28px;
+      z-index: 999;
+      width: 56px; height: 56px;
+      border-radius: 50%;
+      background: #25D366;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 4px 18px rgba(37,211,102,0.42);
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+    .wa-float:hover { transform: scale(1.1); box-shadow: 0 6px 28px rgba(37,211,102,0.56); }
+    .wa-float svg { width: 28px; height: 28px; }
+
+    /* ══════════════ RESPONSIVE ══════════════ */
+    @media(max-width:768px){
+      .section { padding: 64px 0; }
+      nav { padding: 14px 20px; }
+    }
+    @media(max-width:480px){
+      .section { padding: 52px 0; }
+      .btn { padding: 13px 26px; font-size: 14px; }
+    }
+
+    /* ══════════════ FADE ══════════════ */
+    [data-fade] {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    [data-fade].visible { opacity: 1; transform: translateY(0); }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav__logo">Larissa <span>Machado</span></div>
+  <a href="#agendamento" class="nav__cta">
+    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+    Agendar atendimento
+  </a>
+</nav>
+
+<!-- ═══ HERO ═══ -->
+<section id="hero">
+  <div class="hero__inner">
+    <div class="hero__eyebrow">Psicoterapia &amp; Reprogramação Mental</div>
+    <h1>O ciclo emocional que te prende há anos pode ser <em>quebrado em semanas!</em></h1>
+    <p class="hero__sub">
+      Atendimento em Psicoterapia ou Reprogramação Mental com Larissa Machado para mulheres que desejam
+      quebrar padrões emocionais, reconstruir a identidade e se tornar verdadeiramente donas de si.
+    </p>
+    <div class="hero__badges">
+      <span>Atendimento online para mulheres</span>
+      <span>Presencial em Irecê – BA</span>
+    </div>
+    <a href="https://wa.me/SEUNUMEROAQUI?text=Olá%2C%20Larissa!%20Quero%20agendar%20meu%20atendimento." class="btn" target="_blank" rel="noopener">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+      Agendar meu atendimento pelo WhatsApp
+    </a>
+    <p class="hero__note">Um espaço seguro, acolhedor e profundo para você olhar para si com mais clareza — sem julgamentos, sem pressão e no seu tempo.</p>
+  </div>
+</section>
+
+<!-- ═══ IDENTIFICAÇÃO ═══ -->
+<section id="identificacao" class="section">
+  <div class="container" data-fade>
+    <span class="label">Você se reconhece aqui?</span>
+    <h2>Você já percebeu que sabe exatamente o que deveria fazer, mas <em>simplesmente não consegue?</em></h2>
+    <div class="divider"></div>
+    <ul style="list-style:none; margin-bottom:28px;">
+      <li class="ident__text" style="padding-left:20px; position:relative;"><span style="position:absolute;left:0;color:var(--purple);">·</span>Entende que o relacionamento faz mal, mas o medo da solidão fala mais alto.</li>
+      <li class="ident__text" style="padding-left:20px; position:relative;"><span style="position:absolute;left:0;color:var(--purple);">·</span>Gerencia sua carreira com maestria, mas aceita migalhas de atenção e desrespeito.</li>
+      <li class="ident__text" style="padding-left:20px; position:relative;"><span style="position:absolute;left:0;color:var(--purple);">·</span>Sabe perfeitamente o que merece, mas se sabota na hora de impor limites.</li>
+      <li class="ident__text" style="padding-left:20px; position:relative;"><span style="position:absolute;left:0;color:var(--purple);">·</span>Moldou-se tanto para caber na vida do outro que hoje mal reconhece a si mesma.</li>
+      <li class="ident__text" style="padding-left:20px; position:relative;"><span style="position:absolute;left:0;color:var(--purple);">·</span>Vive trocando de parceiro ou dando "segundas chances", mas a solidão e o desrespeito sempre voltam.</li>
+    </ul>
+    <div class="ident__close">
+      Dependência afetiva, medo da solidão, insegurança, baixa autoestima, crenças limitantes.<br>
+      <strong>Tudo isso tem uma raiz em comum: existe um padrão inconsciente profundo por trás das suas escolhas.</strong>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ DORES ═══ -->
+<section id="dores" class="section">
+  <div class="container" data-fade>
+    <span class="label">Esse atendimento pode te ajudar se você sente que...</span>
+    <div class="divider"></div>
+    <div class="dores__grid">
+      <div class="dore-card"><p style="font-size:17px;font-weight:700;color:var(--purple);letter-spacing:0.02em;">REPETE OS MESMOS PADRÕES?</p></div>
+      <div class="dore-card"><p style="font-size:17px;font-weight:700;color:var(--purple);letter-spacing:0.02em;">SE SABOTA MESMO SABENDO O QUE PRECISA FAZER?</p></div>
+      <div class="dore-card"><p style="font-size:17px;font-weight:700;color:var(--purple);letter-spacing:0.02em;">VIVE CANSADA EMOCIONALMENTE?</p></div>
+      <div class="dore-card"><p style="font-size:17px;font-weight:700;color:var(--purple);letter-spacing:0.02em;">TENTA MUDAR, MAS SEMPRE VOLTA PARA O MESMO LUGAR?</p></div>
+      <div class="dore-card"><p style="font-size:17px;font-weight:700;color:var(--purple);letter-spacing:0.02em;">DEPENDE EMOCIONALMENTE DE OUTRAS PESSOAS?</p></div>
+      <div class="dore-card"><p style="font-size:17px;font-weight:700;color:var(--purple);letter-spacing:0.02em;">JÁ NÃO SABE MAIS QUEM É?</p></div>
+    </div>
+    <div class="dores__close">
+      <p><strong>O processo terapêutico te ajuda a sair desse ciclo emocional.</strong></p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ O QUE FAZ ═══ -->
+<section id="sobre-atendimento" class="section">
+  <div class="container" data-fade>
+    <span class="label">O trabalho</span>
+    <h2>Psicoterapia ou Reprogramação Mental para tratar na raiz<br><em>os padrões emocionais</em></h2>
+    <div class="divider"></div>
+    <p>O trabalho da Larissa é baseado na neurociência com escuta terapêutica, acolhimento emocional e ferramentas terapêuticas para ir direto à raiz dos seus bloqueios emocionais.</p>
+    <p>Porque existem dores que não se resolvem apenas com conselhos. Existem padrões que não mudam só porque você entendeu racionalmente.</p>
+    <p>E existem feridas que precisam ser olhadas com <strong>cuidado, técnica e profundidade</strong> para que você deixe de viver reagindo ao passado.</p>
+    <div class="sobre__quote">
+      "Dependência afetiva, medo da solidão, insegurança, baixa autoestima, crenças limitantes —<br>tudo isso tem uma raiz em comum."
+    </div>
+    <div class="cta-group">
+      <a href="https://wa.me/SEUNUMEROAQUI?text=Quero%20conversar%20com%20a%20Larissa." class="btn" target="_blank" rel="noopener">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+        Quero conversar com a Larissa
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ MODALIDADES ═══ -->
+<section id="modalidades" class="section">
+  <div class="container--wide" data-fade>
+    <span class="label" style="display:block;text-align:center;">Modalidades de Atendimento</span>
+    <h2>Como o atendimento acontece</h2>
+    <div class="modal__grid">
+      <div class="modal__card">
+        <span class="modal__badge">Atendimento Global</span>
+        <h3>Para mulheres brasileiras em todo o mundo</h3>
+        <p>O atendimento online permite que você faça seu processo terapêutico de onde estiver, com privacidade, segurança e praticidade.</p>
+        <ul>
+          <li>Sessões 100% online e seguras</li>
+          <li>Adaptação aos fusos horários internacionais</li>
+          <li>Você só precisa de um local reservado</li>
+        </ul>
+        <a href="https://wa.me/SEUNUMEROAQUI?text=Quero%20agendar%20atendimento%20online." class="btn" target="_blank" rel="noopener">Agendar atendimento online</a>
+      </div>
+      <div class="modal__card">
+        <span class="modal__badge">Presencial · Irecê-BA</span>
+        <h3>Atendimento presencial em Irecê</h3>
+        <p>Para mulheres de Irecê e região que desejam um acompanhamento terapêutico presencial, em ambiente acolhedor, reservado e seguro.</p>
+        <p>Indicado para quem prefere o contato direto e a presença no consultório.</p>
+        <ul>
+          <li>Consultório em Irecê-BA</li>
+          <li>Ambiente reservado e seguro</li>
+          <li>Mediante agendamento</li>
+        </ul>
+        <a href="https://wa.me/SEUNUMEROAQUI?text=Quero%20agendar%20atendimento%20presencial%20em%20Irecê." class="btn btn--outline" target="_blank" rel="noopener">Agendar presencial em Irecê</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PSICOTERAPIA ═══ -->
+<section id="psicoterapia" class="section">
+  <div class="inner container" data-fade>
+    <span class="label">Psicoterapia</span>
+    <h2>Psicoterapia: para entender sua história<br><em>e reorganizar sua vida emocional</em></h2>
+    <div class="divider divider--purple"></div>
+    <p>A psicoterapia é um espaço para você falar, elaborar, compreender e dar nome ao que sente.</p>
+    <p>É onde você começa a enxergar os padrões que se repetem, as dores que ainda influenciam suas escolhas e as crenças que moldam sua forma de se relacionar consigo mesma e com os outros.</p>
+    <div class="psico__temas">
+      <h4>Temas que podem ser trabalhados</h4>
+      <div class="psico__tags">
+        <span>Emoções</span><span>Comportamentos</span><span>Baixa autoestima</span>
+        <span>Autoconhecimento</span><span>Metas e objetivos</span><span>Dependência emocional</span>
+        <span>Relacionamentos difíceis</span><span>Dificuldade de impor limites</span><span>Culpa</span>
+        <span>Insegurança</span><span>Autossabotagem</span><span>Processos de mudança e recomeços</span>
+        <span>Transição</span>
+      </div>
+    </div>
+    <div class="psico__close">
+      <p>Você não precisa esperar chegar ao limite para buscar ajuda.<br>
+      <em>O primeiro passo de cura é admitir: "eu não quero mais carregar isso sozinha."</em></p>
+    </div>
+    <div class="cta-group">
+      <a href="https://wa.me/SEUNUMEROAQUI?text=Quero%20agendar%20a%20minha%20consulta%20de%20psicoterapia." class="btn" target="_blank" rel="noopener">Agendar a minha consulta de psicoterapia</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ REPROGRAMAÇÃO MENTAL ═══ -->
+<section id="hipnoterapia" class="section">
+  <div class="inner container" data-fade>
+    <span class="label label--on-dark">Reprogramação Mental</span>
+    <h2>Para acessar camadas<br><em>emocionais profundas</em></h2>
+    <div class="divider"></div>
+    <p>Muitas mulheres sabem exatamente o que precisam mudar. Sabem que precisam se valorizar. Sabem que precisam sair de certos ciclos. Sabem que precisam parar de aceitar migalhas emocionais.</p>
+    <p><strong>Mas saber não é o mesmo que conseguir.</strong></p>
+    <p>A Reprogramação Mental trabalha com estados de foco e relaxamento para acessar conteúdos emocionais mais profundos — ajudando a ressignificar experiências, crenças e padrões inconscientes que a força de vontade sozinha não alcança.</p>
+    <ul class="hipno__list">
+      <li>Bloqueios emocionais</li><li>Medos e insegurança</li>
+      <li>Traumas emocionais</li><li>Padrões repetitivos em relacionamentos</li>
+      <li>Crenças de desvalor</li><li>Autossabotagem</li>
+      <li>Ansiedade ligada a vínculos afetivos</li><li>Dificuldade de se sentir suficiente</li>
+    </ul>
+    <div class="hipno__obs">
+      <h4>Você permanece no controle durante todo o processo</h4>
+      <ul>
+        <li>Você não perde o controle. Fica consciente o tempo todo.</li>
+        <li>Você não "apaga" nem faz nada contra sua vontade.</li>
+        <li>É um estado de foco e relaxamento com objetivo terapêutico.</li>
+        <li>Segurança e cuidado em cada etapa do processo.</li>
+      </ul>
+    </div>
+    <div class="cta-group">
+      <a href="https://wa.me/SEUNUMEROAQUI?text=Quero%20saber%20mais%20sobre%20a%20Reprogramação%20Mental." class="btn btn--white" target="_blank" rel="noopener">Quero saber mais sobre Reprogramação Mental</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ DIFERENCIAL ═══ -->
+<section id="diferencial" class="section">
+  <div class="container" data-fade>
+    <span class="label">Por que é diferente</span>
+    <h2>Ela não trabalha com<br><em>frases prontas de autoestima.</em></h2>
+    <div class="divider divider--center"></div>
+    <p>O trabalho não é dizer "se valorize" para uma mulher que <em>já sabe</em> que precisa se valorizar.</p>
+    <p>O ponto é entender <strong>por que, mesmo sabendo disso, ela continua se abandonando.</strong></p>
+    <p>A Larissa trabalha com padrões, ciclos e reprogramação emocional. O foco não é motivação superficial — é um trabalho mais profundo com aquilo que mantém a mulher presa aos mesmos comportamentos e escolhas.</p>
+    <div class="diferencial__frase">"Autonomia não se pede. Se constrói."</div>
+  </div>
+</section>
+
+<!-- ═══ PARA QUEM ═══ -->
+<section id="para-quem" class="section">
+  <div class="container--wide" data-fade>
+    <span class="label" style="display:block;text-align:center;margin-bottom:8px;">Para quem é</span>
+    <h2>Esse atendimento é para você?</h2>
+    <div class="paraquem__grid">
+      <div class="paraquem__card paraquem__card--sim">
+        <h3>É para você se…</h3>
+        <ul>
+          <li>Você quer se conhecer de verdade</li>
+          <li>Deseja quebrar padrões emocionais repetitivos</li>
+          <li>Está cansada de sofrer por relações que te diminuem</li>
+          <li>Quer fortalecer sua autoestima de forma real</li>
+          <li>Quer aprender a colocar limites sem culpa</li>
+          <li>Sente que precisa de ajuda para organizar sua vida emocional</li>
+          <li>Quer cuidar de si sem se sentir egoísta</li>
+          <li>Busca processo com profundidade, acolhimento e direção</li>
+        </ul>
+      </div>
+      <div class="paraquem__card paraquem__card--nao">
+        <h3>Talvez não seja para você se…</h3>
+        <ul>
+          <li>Você procura uma fórmula mágica sem participação no processo</li>
+          <li>Quer apenas conselhos rápidos, sem olhar para a raiz</li>
+          <li>Não está disposta a se responsabilizar pelas próprias escolhas</li>
+          <li>Espera que a terapia mude outra pessoa por você</li>
+          <li>Busca atendimento emergencial para crises que exigem suporte médico imediato</li>
+        </ul>
+      </div>
+    </div>
+    <div class="paraquem__nota">
+      <strong>Nota de cuidado:</strong> Em casos de emergência emocional, risco à própria vida ou a terceiros, procure atendimento de urgência, serviço médico ou apoio especializado imediato.
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SOBRE LARISSA ═══ -->
+<section id="sobre-larissa" class="section">
+  <div class="container" data-fade>
+    <div class="sobre__grid">
+      <div class="sobre__foto">
+        <div class="sobre__foto-placeholder">Foto de<br>Larissa Machado<br>aqui</div>
+      </div>
+      <div class="sobre__content">
+        <span class="label">Sobre</span>
+        <h2>Larissa Machado</h2>
+        <div class="divider"></div>
+        <p>Larissa Machado é Psicoterapeuta e Hipnoterapeuta com atendimento presencial em Irecê, Bahia, e online para mulheres de todo o Brasil.</p>
+        <p>Seu trabalho é voltado para mulheres que desejam quebrar ciclos emocionais, fortalecer a autoestima e desenvolver autonomia emocional de verdade.</p>
+        <p>Com uma abordagem forte, empática e direta, Larissa acolhe mulheres que muitas vezes já sabem o que precisam mudar — mas ainda não conseguem sustentar essa mudança sozinhas.</p>
+        <p>Sua missão é ajudar cada mulher a olhar para a própria história com mais clareza, reconhecer padrões inconscientes e reconstruir uma relação mais segura consigo mesma.</p>
+        <div class="sobre__assinatura">"Você não está presa. Você está num ciclo. E ciclo quebra."</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ AGENDAMENTO ═══ -->
+<section id="agendamento" class="section">
+  <div class="container" data-fade>
+    <span class="label">Agendamento</span>
+    <h2>Como agendar seu<br><em>atendimento</em></h2>
+    <div class="divider"></div>
+    <p class="lead">O agendamento é feito pelo WhatsApp. Clique no botão, informe se deseja atendimento presencial em Irecê ou online, e explique brevemente o que está buscando.</p>
+    <div class="steps">
+      <div class="step">
+        <div class="step__num">1</div>
+        <div class="step__content">
+          <h4>Clique no botão do WhatsApp</h4>
+          <p>Você será direcionada para iniciar a conversa com a Larissa.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step__num">2</div>
+        <div class="step__content">
+          <h4>Informe sua modalidade de interesse</h4>
+          <p>Presencial em Irecê-BA ou online para todo o Brasil.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step__num">3</div>
+        <div class="step__content">
+          <h4>Explique brevemente seu momento</h4>
+          <p>Você não precisa contar tudo de uma vez. Apenas o suficiente para iniciar.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step__num">4</div>
+        <div class="step__content">
+          <h4>Combine o melhor horário</h4>
+          <p>O atendimento será agendado conforme disponibilidade.</p>
+        </div>
+      </div>
+    </div>
+    <div class="cta-group">
+      <a href="https://wa.me/SEUNUMEROAQUI?text=Olá%2C%20Larissa!%20Quero%20agendar%20meu%20atendimento." class="btn" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+        Falar com Larissa no WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FAQ ═══ -->
+<section id="faq" class="section">
+  <div class="container" data-fade>
+    <span class="label" style="display:block;text-align:center;margin-bottom:8px;">Perguntas frequentes</span>
+    <h2>Dúvidas comuns</h2>
+    <div class="faq__list">
+      <details class="faq__item"><summary>A Larissa atende presencialmente?</summary><p class="faq__answer">Sim. A Larissa realiza atendimentos presenciais em Irecê, Bahia, mediante agendamento.</p></details>
+      <details class="faq__item"><summary>Posso fazer atendimento online?</summary><p class="faq__answer">Sim. A Larissa atende online mulheres de todo o Brasil. O atendimento online é indicado para quem mora em outra cidade ou prefere fazer o processo de casa, com privacidade e praticidade.</p></details>
+      <details class="faq__item"><summary>Psicoterapia e hipnoterapia são a mesma coisa?</summary><p class="faq__answer">Não exatamente. A psicoterapia é um processo de escuta, elaboração e compreensão emocional. A hipnoterapia é uma ferramenta terapêutica que acessa padrões mais profundos. Dependendo do caso, as duas abordagens podem se complementar.</p></details>
+      <details class="faq__item"><summary>Na hipnoterapia eu perco o controle?</summary><p class="faq__answer">Não. Você permanece consciente e participativa durante todo o processo. A hipnose terapêutica não é controle mental — é um estado de foco e relaxamento conduzido com objetivo terapêutico.</p></details>
+      <details class="faq__item"><summary>Esse atendimento é só para dependência emocional?</summary><p class="faq__answer">Não. Embora seja um dos temas centrais do trabalho, o atendimento também ajuda mulheres com baixa autoestima, ansiedade emocional, medos, insegurança, autossabotagem, traumas e dificuldade de impor limites.</p></details>
+      <details class="faq__item"><summary>Sou cristã. Posso fazer hipnoterapia?</summary><p class="faq__answer">Sim. O trabalho da Larissa respeita a fé da paciente. A proposta não é substituir sua fé, mas oferecer uma ferramenta terapêutica para trabalhar padrões emocionais com cuidado e responsabilidade.</p></details>
+      <details class="faq__item"><summary>Em quanto tempo vou ver resultado?</summary><p class="faq__answer">Cada pessoa tem um ritmo. O objetivo não é prometer resultado imediato, mas construir uma transformação consistente e segura. Algumas percebem mudanças em poucas sessões; outras precisam de um processo mais longo.</p></details>
+      <details class="faq__item"><summary>O atendimento substitui médico ou psiquiatra?</summary><p class="faq__answer">Não. Psicoterapia e hipnoterapia podem ajudar em muitos processos emocionais, mas não substituem acompanhamento médico ou psiquiátrico quando necessário.</p></details>
+      <details class="faq__item"><summary>Como faço para agendar?</summary><p class="faq__answer">Clique no botão do WhatsApp, envie uma mensagem informando que deseja agendar com a Larissa, e escolha entre presencial em Irecê ou online para todo o Brasil.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CTA FINAL ═══ -->
+<section id="cta-final">
+  <div class="container" data-fade>
+    <h2>Você não precisa esperar<br>chegar ao limite para<br><em>cuidar de si.</em></h2>
+    <div class="divider divider--center" style="background:var(--lilac-mid);"></div>
+    <p>Talvez você tenha passado muito tempo tentando resolver tudo sozinha.</p>
+    <p>Mas existe um momento em que pedir ajuda não é sinal de fraqueza.<br>É sinal de que você decidiu <strong>parar de se abandonar.</strong></p>
+    <p>Se você sente que está pronta para olhar para sua história com mais profundidade, entender seus padrões e começar a quebrar os ciclos que te prendem — fale com a Larissa.</p>
+    <div class="cta-group">
+      <a href="https://wa.me/SEUNUMEROAQUI?text=Olá%2C%20Larissa!%20Quero%20agendar%20meu%20atendimento." class="btn btn--white" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+        Agendar meu atendimento agora
+      </a>
+    </div>
+    <p class="cta__note">Presencial em Irecê – Bahia &nbsp;·&nbsp; Online para todo o Brasil</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p><strong>Larissa Machado</strong> — Psicoterapeuta e Hipnoterapeuta<br>
+  Irecê, Bahia · Atendimento online para todo o Brasil</p>
+</footer>
+
+<!-- FLOATING WA -->
+<a class="wa-float" href="https://wa.me/SEUNUMEROAQUI?text=Olá%2C%20Larissa!%20Quero%20agendar%20meu%20atendimento." target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+</a>
+
+<script>
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('visible'); obs.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('[data-fade]').forEach(el => obs.observe(el));
+</script>
+</body>
+</html>
